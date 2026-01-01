@@ -1,0 +1,10 @@
+<p>home Page</p>
+<!-- <a [routerLink]="['profile',{name:'peter'}]">Go To Profile</a> -->
+<!-- <button (click)="goToProfile()">Go To Profile</button> -->
+ <!-- <a routerLink="profile">Go To Profile</a> -->
+  
+ <ul>
+    @for (user of users; track user.id) {
+        <li><a routerLink="user/{{user.id}}">{{user.name}}</a></li>
+    }
+ </ul>
